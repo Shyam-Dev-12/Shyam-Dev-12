@@ -8,13 +8,13 @@ I'm a **Full-Stack MERN Developer** passionate about building modern, responsive
 
 ### Technical Skills
 
-**Frontend:** React.js | Redux | Context API | JavaScript (ES6+) | HTML5 | CSS3 | Bootstrap | Tailwind CSS
+**Frontend:** HTML5 | CSS3 | JavaScript (ES6+) | React.js | Vite | Redux | Context API | RTK Query | Axios | Bootstrap | Tailwind CSS | DaisyUI
 
-**Backend:** Node.js | Express.js | RESTful APIs
+**Backend:** Node.js | Express.js | RESTful API Development | OTP Authentication | Payment Gateway Integration
 
 **Database:** MongoDB | Mongoose
 
-**Tools:** VS Code | Git | GitHub | Postman | Cloudinary | Vercel | Netlify
+**Development Tools:** Git | GitHub | VS Code | Postman | NPM
 
 ---
 
