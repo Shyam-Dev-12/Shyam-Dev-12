@@ -26,7 +26,6 @@ I'm a **Full-Stack MERN Developer** passionate about building modern, responsive
 - Integrated Razorpay for online payment processing.
 - Built the application using MongoDB, Express.js, React.js, and Node.js.
 - **Live Demo:** [Add your live website URL]
-- **GitHub:** [Add your repository URL]
 
 **2. SoundsX | Product Catalogue Website**
 
